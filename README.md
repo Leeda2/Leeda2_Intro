@@ -23,13 +23,16 @@
 
 ## 💼 프로젝트 경력
 
+프로젝트명을 선택하면 상세 업무와 개발 환경을 볼 수 있습니다.
+
 | 프로젝트 | 담당 업무 | 주요 기술 |
 | --- | --- | --- |
-| [법률 서비스](career/previous-projects.md) | Spring Boot 전환, 법령 변경 대응, 저장 프로시저 개선 및 데이터 이관 | Java · Spring Boot · SQL Server · Oracle |
-| [기업용 안전보건 관리](career/previous-projects.md#기업용-안전보건-관리-모듈-신규-개발) | 점검 이력 관리 모듈 신규 개발, 담당자별 조회 및 입력 검증 | Java · Spring · JSP · jQuery · MySQL |
-| [설문·통계 플랫폼](career/previous-projects.md#온라인-설문-및-통계-시스템) | 문항 분기, 중복 응답 제한, 분석 데이터 추출 | PHP · JavaScript · MySQL |
-| [사내 ERP 및 관리 시스템](career/previous-projects.md#그-밖의-개발-경험) | ERP 모듈 이전, 업무 로직 수정 및 기능 검증 | Java · JPA · Spring |
-| [미디어 콘텐츠 플랫폼](career/media-platform.md) · 2026.09–12 | 사용자 관리와 콘텐츠 입고 기능 수정, 오픈 전 결함 대응 | Java · Spring Boot · Vue 3 |
+| [법률 서비스](career/legal-service.md) | Spring Boot 전환, 법령 변경 대응, 저장 프로시저 개선 및 데이터 이관 | Java · Spring Boot · SQL Server · Oracle |
+| [기업용 안전보건 관리](career/safety.md) | 점검 이력 관리 모듈 신규 개발, 담당자별 조회 및 입력 검증 | Java · Spring · JSP · jQuery · MySQL |
+| [설문·통계 플랫폼](career/survey.md) | 문항 분기, 중복 응답 제한, 분석 데이터 추출 | PHP · JavaScript · MySQL |
+| [사내 ERP 모듈 이전](career/erp.md) | 기존 ERP 기능 재구현, 테스트 및 배포 지원 | Java · JPA · MySQL |
+| [사내 관리 시스템](career/internal-system.md) | 업무 조건별 처리 로직 수정, 장애 로그 분석 및 검증 | Java · Spring · JSP |
+| [미디어 콘텐츠 플랫폼](career/media-platform.md) | 사용자 관리와 콘텐츠 입고 기능 수정, 오픈 전 결함 대응 | Java · Spring Boot · Vue 3 |
 
 ## 🧩 개인 프로젝트
 

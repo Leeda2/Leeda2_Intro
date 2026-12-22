@@ -23,20 +23,20 @@
 
 ## 💼 프로젝트 경력
 
-프로젝트명을 선택하면 상세 업무와 개발 환경을 볼 수 있습니다.
+프로젝트명을 선택하면 팀 구성과 담당 범위, 구현 과정과 결과를 확인할 수 있습니다. 기간은 프로젝트 참여 기준입니다.
 
-| 프로젝트 | 담당 업무 | 주요 기술 |
-| --- | --- | --- |
-| [법률 서비스](career/legal-service.md) | Spring Boot 전환, 법령 변경 대응, 저장 프로시저 개선 및 데이터 이관 | Java · Spring Boot · SQL Server · Oracle |
-| [기업용 안전보건 관리](career/safety.md) | 점검 이력 관리 모듈 신규 개발, 담당자별 조회 및 입력 검증 | Java · Spring · JSP · jQuery · MySQL |
-| [설문·통계 플랫폼](career/survey.md) | 문항 분기, 중복 응답 제한, 분석 데이터 추출 | PHP · JavaScript · MySQL |
-| [사내 ERP 모듈 이전](career/erp.md) | 기존 ERP 기능 재구현, 테스트 및 배포 지원 | Java · JPA · MySQL |
-| [사내 관리 시스템](career/internal-system.md) | 업무 조건별 처리 로직 수정, 장애 로그 분석 및 검증 | Java · Spring · JSP |
-| [미디어 콘텐츠 플랫폼](career/media-platform.md) | 사용자 관리와 콘텐츠 입고 기능 수정, 오픈 전 결함 대응 | Java · Spring Boot · Vue 3 |
+| 프로젝트 | 참여 기간 | 담당 업무 | 주요 기술 |
+| --- | --- | --- | --- |
+| [법률 서비스](career/legal-service.md) | 2024.04 – 2025.11 | Spring Boot 전환, 법령 변경 대응, 저장 프로시저 개선 및 데이터 이관 | Java · Spring Boot · SQL Server · Oracle |
+| [기업용 안전보건 관리](career/safety.md) | 2023.07 – 2024.03 | 점검 이력 관리 모듈 신규 개발, 담당자별 조회 및 입력 검증 | Java · Spring · JSP · jQuery · MySQL |
+| [설문·통계 플랫폼](career/survey.md) | 2020.09 – 2022.11 | 문항 분기, 중복 응답 제한, 분석 데이터 추출 | PHP · JavaScript · MySQL |
+| [사내 ERP 모듈 이전](career/erp.md) | 2024.03 – 2024.04 | 기존 ERP 기능 재구현, 테스트 및 배포 지원 | Java · JPA · MySQL |
+| [사내 관리 시스템](career/internal-system.md) | 2023.02 – 2023.06 | 업무 조건별 처리 로직 수정, 장애 로그 분석 및 검증 | Java · Spring · JSP |
+| [미디어 콘텐츠 플랫폼](career/media-platform.md) | 2026.09 – 2026.12 | 사용자 관리와 콘텐츠 입고 기능 수정, 오픈 전 결함 대응 | Java · Spring Boot · Vue 3 |
 
 ## 🧩 개인 프로젝트
 
-**TravelMate · 여행 관리 서비스**  
+**[TravelMate · 여행 관리 서비스](projects/travelmate.md)** · 2026.06  
 Spring Boot와 JPA로 여행 일정, 지출, 첨부 문서의 관계를 구성하고 React로 화면을 구현했습니다. 자주 바뀌는 날씨는 실시간으로 조회하고, 국가별 여행 가이드는 H2에 저장해 재사용했습니다. 개발 과정에서 AI 도구를 활용했습니다.
 
 ## 🎓 학력 및 자격

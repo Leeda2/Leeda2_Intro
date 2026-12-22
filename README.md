@@ -1,45 +1,42 @@
-# 이다혜 | Java 백엔드 개발자
+# 👋 안녕하세요, 백엔드 개발자 이다혜입니다
 
-PHP로 설문·통계 시스템을 개발하며 웹 개발을 시작했고, 이후 Java와 Spring 기반의 안전보건 관리 시스템, 법률 서비스, 미디어 플랫폼에서 일했습니다.
+![Java](https://img.shields.io/badge/Java-243B53?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-397A28?style=flat-square&logo=springboot&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-285F91?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-585C91?style=flat-square&logo=php&logoColor=white)
 
-최근에는 콘텐츠 제공사업자의 사용자 관리와 콘텐츠 입고 기능을 담당했습니다. 저장한 값이 화면에 다르게 표시되거나 의도하지 않은 조회가 발생하면, 입력부터 재조회까지 데이터가 바뀌는 지점을 따라가며 원인을 찾습니다.
+5년 이상 웹 서비스를 개발하고 운영해 왔습니다. PHP와 MySQL로 설문·통계 시스템을 개발하며 시작해, Java와 Spring을 중심으로 기업용 업무 시스템을 구축하고 법률 서비스를 운영했습니다.
 
-## 주요 작업
+업무 규칙을 코드와 데이터 구조에 반영하는 일을 해 왔습니다. 법률 서비스에서는 법무·고객지원 담당자와 법령 개정에 따른 변경 사항을 정리하고, 서비스 로직과 저장 프로시저를 함께 수정했습니다.
 
-### [미디어 콘텐츠 관리·편성 플랫폼](career/media-platform.md)
+## 🛠️ Tech Stack
 
-Java와 Vue 3로 사용자 검색·페이징 및 승인 상태별 화면 처리를 수정했습니다. 콘텐츠 입고 과정에서는 관람 등급과 시청 등급의 저장·조회 오류를 처리하고, 단편과 시리즈의 유형 코드를 화면에 매핑했습니다.
-
-### [초기화 버튼을 누르면 왜 목록까지 바뀔까?](troubleshooting/vue-watch.md)
-
-검색 조건만 지우려 했는데 목록 조회까지 실행됐습니다. 버튼 이벤트에서 부모 컴포넌트의 `watch`까지 추적해 원인을 찾고, 초기화 후에도 기존 결과가 유지되도록 수정했습니다.
-
-## 이전 프로젝트
-
-| 분야 | 주요 개발 경험 |
+| 분야 | 실무에서 사용한 기술 |
 | --- | --- |
-| 법률 서비스 | Spring Boot 전환, 법령 개정에 따른 업무 로직 변경, 저장 프로시저 설계 및 오류 수정 |
-| 안전보건 관리 | Java·Spring 기반 점검 이력 관리, DB 프로시저 날짜 검증, JSP·jQuery 화면 개발 |
-| 설문·통계 | 조건별 문항 분기, 중복 응답 제한, MySQL 데이터 설계 및 추출 |
+| 백엔드 | Java · Spring Boot · Spring MVC · MyBatis · JPA · PHP |
+| 데이터베이스 | MySQL · SQL Server · Oracle · PostgreSQL |
+| 프론트엔드 | JavaScript · JSP · jQuery · Vue 3 · AG Grid |
+| 빌드 및 협업 | Gradle · Git · SVN · Jenkins · Jira · Confluence |
 
-[이전 프로젝트 상세 보기 · 사내 ERP 및 관리 시스템 포함](career/previous-projects.md)
+## 📌 핵심 역량
 
-## 개인 프로젝트 · TravelMate
+- **기존 서비스 개선** — Spring Boot 전환에 참여해 XML 설정과 배포 절차를 단순화했습니다. 운영 오류가 발생하면 컨트롤러부터 서비스 계층, DB 프로시저까지 처리 흐름을 추적했습니다.
+- **데이터 설계와 검증** — 설문 응답 데이터를 설계하고 분석용으로 가공했습니다. 안전보건 시스템에서는 DB 프로시저로 입력 날짜를 검증하고 담당자별 조회 조건을 구현했습니다.
+- **업무 시스템 개발** — 수기로 관리하던 안전 점검 업무를 문서 등록, 증빙 첨부, 조치 이력 조회로 연결해 담당자가 점검 기록을 추적할 수 있도록 했습니다.
 
-여행 일정과 지출, 첨부 문서를 한곳에서 관리하는 웹 서비스입니다. AI 개발 도구의 도움을 받아 Spring Boot와 JPA로 여행 일정과 하위 데이터의 관계를 구성하고, React 18과 Vite로 화면을 만들었습니다.
+## 💼 프로젝트 경력
 
-- **데이터 관리** — 여러 파일을 한 번에 업로드하고 여행 일정에 연결합니다. 로컬에서는 H2를 파일 모드로 사용해 재실행 후에도 데이터를 유지합니다.
-- **외부 데이터 처리** — 도시별 날씨는 실시간으로 조회하고, 변경이 드문 국가별 AI 여행 가이드는 DB에 저장해 같은 국가를 다시 조회할 때 재사용합니다.
+| 프로젝트 | 담당 업무 | 주요 기술 |
+| --- | --- | --- |
+| [법률 서비스](career/previous-projects.md) | Spring Boot 전환, 법령 변경 대응, 저장 프로시저 개선 및 데이터 이관 | Java · Spring Boot · SQL Server · Oracle |
+| [기업용 안전보건 관리](career/previous-projects.md#기업용-안전보건-관리-모듈-신규-개발) | 점검 이력 관리 모듈 신규 개발, 담당자별 조회 및 입력 검증 | Java · Spring · JSP · jQuery · MySQL |
+| [설문·통계 플랫폼](career/previous-projects.md#온라인-설문-및-통계-시스템) | 문항 분기, 중복 응답 제한, 분석 데이터 추출 | PHP · JavaScript · MySQL |
+| [사내 ERP 및 관리 시스템](career/previous-projects.md#그-밖의-개발-경험) | ERP 모듈 이전, 업무 로직 수정 및 기능 검증 | Java · JPA · Spring |
+| [미디어 콘텐츠 플랫폼](career/media-platform.md) · 2026.09–12 | 사용자 관리와 콘텐츠 입고 기능 수정, 오픈 전 결함 대응 | Java · Spring Boot · Vue 3 |
 
-## 자격
+## 🧩 개인 프로젝트
 
+**TravelMate · 여행 관리 서비스**  
+Spring Boot와 JPA로 여행 일정, 지출, 첨부 문서의 관계를 구성하고 React로 화면을 구현했습니다. 자주 바뀌는 날씨는 실시간으로 조회하고, 국가별 여행 가이드는 H2에 저장해 재사용했습니다. 개발 과정에서 AI 도구를 활용했습니다.
+
+## 🎓 학력 및 자격
+
+- 한국공학대학교(구 한국산업기술대학교) 컴퓨터공학 학사
 - SQL 개발자(SQLD) · 2024.04
-
-## 사용 기술
-
-| 분야 | 기술 |
-| --- | --- |
-| 백엔드 | Java, Spring Boot, Spring MVC, MyBatis, PHP |
-| 데이터베이스 | PostgreSQL, Oracle, MySQL, SQL Server |
-| 화면 개발 | JavaScript, Vue 3, AG Grid, JSP, jQuery |
-| 빌드 및 협업 | Gradle, Git, Jira, Confluence |

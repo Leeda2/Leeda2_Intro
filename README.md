@@ -1,41 +1,32 @@
-# 🖐️ 안녕하세요, [이름/닉네임]입니다!
+# 이다혜 | Java 백엔드 개발자
 
-> **실무 중심의 문제 해결 능력을 갖춘 5년 차 웹개발자**입니다.  
-> 확장성 있는 서버 아키텍처 설계와 안정적인 비즈니스 로직 구현에 관심이 많습니다.
+PHP로 설문·통계 시스템을 개발하며 웹 개발을 시작했고, 이후 Java와 Spring 기반의 안전보건 관리 시스템, 법률 서비스, 미디어 플랫폼에서 일했습니다.
 
-<br/>
+최근에는 콘텐츠 제공사업자의 사용자 관리와 콘텐츠 입고 기능을 담당했습니다. 저장한 값이 화면에 다르게 표시되거나 의도하지 않은 조회가 발생하면, 입력부터 재조회까지 데이터가 바뀌는 지점을 따라가며 원인을 찾습니다.
 
-## 🛠️ Tech Stack
+## 주요 작업
 
-### Languages & Frameworks
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+### [미디어 콘텐츠 관리·편성 플랫폼](career/media-platform.md)
 
-### Databases & Infrastructure
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+Java와 Vue 3로 사용자 검색·페이징 및 승인 상태별 화면 처리를 수정했습니다. 콘텐츠 입고 과정에서는 관람 등급과 시청 등급의 저장·조회 오류를 처리하고, 단편과 시리즈의 유형 코드를 화면에 매핑했습니다.
 
-<br/>
+### [초기화 버튼을 누르면 왜 목록까지 바뀔까?](troubleshooting/vue-watch.md)
 
-## 📌 Main Focus & Interest
-- ⚙️ **Backend:** 안정적인 API 설계 및 데이터베이스 최적화
-- 🔄 **Automation:** GitHub Actions를 활용한 모니터링 & 배치 자동화
-- 📈 **Performance:** 레거시 코드 리팩토링 및 쿼리 성능 개선
+검색 조건만 지우려 했는데 목록 조회까지 실행됐습니다. 버튼 이벤트에서 부모 컴포넌트의 `watch`까지 추적해 원인을 찾고, 초기화 후에도 기존 결과가 유지되도록 수정했습니다.
 
-<br/>
+## 이전 프로젝트
 
-## 📊 GitHub Stats
+| 분야 | 담당 업무 |
+| --- | --- |
+| 법률 서비스 | 서비스 운영 및 Spring Boot 전환 작업 참여 |
+| 안전보건 관리 | Java 기반 업무 시스템 신규 기능 개발 |
+| 설문·통계 | PHP 기반 온라인 설문 및 통계 기능 개발 |
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_ID&show_icons=true&theme=radial&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_ID&layout=compact&theme=radial&hide_border=true" alt="Top Languages" width="48%" />
-</div>
+## 사용 기술
 
-<br/>
-
-## 📫 Contact
-- **Email:** `your_email@example.com`
-- **Blog/Portfolio:** [내 블로그 링크](https://your-blog-url.com)
+| 분야 | 기술 |
+| --- | --- |
+| 백엔드 | Java, Spring Boot, Spring MVC, MyBatis, PHP |
+| 데이터베이스 | PostgreSQL, Oracle, MySQL, SQL Server |
+| 화면 개발 | JavaScript, Vue 3, AG Grid, JSP, jQuery |
+| 빌드 및 협업 | Gradle, Git, Jira, Confluence |

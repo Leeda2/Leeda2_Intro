@@ -1,6 +1,6 @@
 # 프로젝트별 경력기술서
 
-- [미디어 콘텐츠 플랫폼](media-platform.md)
+- [지니TV 미디어 콘텐츠 플랫폼](media-platform.md)
 - [법률 서비스](legal-service.md)
 - [사내 ERP 모듈 이전](erp.md)
 - [기업용 안전보건 관리](safety.md)

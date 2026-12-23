@@ -1,4 +1,4 @@
-# 👋 안녕하세요, 백엔드 개발자 이다혜입니다
+# 다양한 도메인의 경험이 있는 백엔드 개발자 이다혜입니다
 
 ![Java](https://img.shields.io/badge/Java-243B53?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-397A28?style=flat-square&logo=springboot&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-285F91?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-585C91?style=flat-square&logo=php&logoColor=white)
 
@@ -27,8 +27,6 @@ PHP 2년, JAVA 3년 웹 서비스를 개발하고 운영해 왔습니다. PHP �
 | 형상관리 및 협업 | Git · SVN · Jira · Confluence |
 
 ## 💼 프로젝트 경력
-
-최근 참여한 프로젝트부터 정리했습니다. 프로젝트명을 클릭하면 팀 구성, 개발 환경, 담당 업무와 문제 해결 사례를 확인할 수 있습니다.
 
 | 참여 기간 | 프로젝트 | 주요 업무 | 주요 기술 |
 | --- | --- | --- | --- |

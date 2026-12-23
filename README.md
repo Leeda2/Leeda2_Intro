@@ -4,7 +4,7 @@
 
 5년 이상 웹 서비스를 개발하고 운영해 왔습니다. PHP와 MySQL로 설문·통계 시스템을 개발하며 시작해, Java와 Spring을 중심으로 기업용 업무 시스템을 구축하고 법무관리 솔루션을 운영했습니다.
 
-COLAW에서 등기·민사·개인회생·파산 사건의 비용 계산 기능을 주로 담당했습니다. 법무·고객지원 담당자와 법령 개정에 따른 변경 사항을 정리하고, 서비스 로직과 저장 프로시저를 함께 수정했습니다.
+COLAW에서는 등기·민사·개인회생·파산 사건의 비용 계산 로직을 유지보수했습니다. DB에서 조회한 연도별 세율과 요율을 화면 계산에 적용하고, 문서 출력에 필요한 계산은 ClipReport용 SQL에서 수정했습니다.
 
 ## 🛠️ Tech Stack
 
@@ -28,7 +28,7 @@ COLAW에서 등기·민사·개인회생·파산 사건의 비용 계산 기능�
 | 프로젝트 | 참여 기간 | 담당 업무 | 주요 기술 |
 | --- | --- | --- | --- |
 | [지니TV 미디어 콘텐츠 플랫폼](career/media-platform.md) | 2026.09 – 2026.12 | 사용자 관리와 콘텐츠 입고 기능 수정, 오픈 전 결함 대응 | Java · Spring Boot · Vue 3 |
-| [COLAW 법무관리 솔루션](career/legal-service.md) | 2024.04 – 2025.11 | 사건 유형별 비용 계산, 법률 문서 작성·출력, Spring Boot 전환 및 저장 프로시저 개선 | Java · Spring Boot · SQL Server · Oracle |
+| [COLAW 법무관리 솔루션](career/legal-service.md) | 2024.04 – 2025.11 | 비용 계산식 유지보수, 법률 문서 작성·출력, Spring Boot 전환 및 저장 프로시저 개선 | Java · Spring Boot · JavaScript · SQL Server · Oracle |
 | [사내 ERP 모듈 이전](career/erp.md) | 2024.03 – 2024.04 | 기존 ERP 기능 재구현, 테스트 및 배포 지원 | Java · JPA · MySQL |
 | [기업용 안전보건 관리](career/safety.md) | 2023.07 – 2024.03 | 점검 이력 관리 모듈 신규 개발, 담당자별 조회 및 입력 검증 | Java · Spring · JSP · jQuery · MySQL |
 | [사내 관리 시스템](career/internal-system.md) | 2023.02 – 2023.06 | 업무 조건별 처리 로직 수정, 장애 로그 분석 및 검증 | Java · Spring · JSP |

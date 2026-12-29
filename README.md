@@ -1,58 +1,87 @@
-# 이다혜 | Java · Spring Boot 백엔드 개발자
+# 이다혜 | Java Backend Developer
 
-![Java](https://img.shields.io/badge/Java-243B53?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-397A28?style=flat-square&logo=springboot&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-285F91?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-585C91?style=flat-square&logo=php&logoColor=white)
+약 5년간 PHP와 Java를 기반으로 웹 서비스를 개발하고 운영해 온 백엔드 개발자입니다. 기업용 업무 시스템과 B2B 솔루션의 신규 구축 및 고도화 경험을 바탕으로 비즈니스 로직 구현, 데이터 처리, 서비스 운영 및 안정화 업무를 수행해 왔습니다.
 
-PHP로 고객사별 온라인 설문 로직을 구현하며 웹 개발을 시작했습니다. 이후 Java와 Spring을 중심으로 안전보건 관리 시스템, 법무관리 솔루션, 미디어 콘텐츠 플랫폼을 개발하고 운영했습니다.
+| 구분 | 내용 |
+|---|---|
+| 총 경력 | 약 5년 |
+| 직무 | Java 백엔드 개발 |
+| 주력 기술 | Java · Spring Framework · Spring Boot · SQL |
 
-화면에 표시된 값이 저장한 값과 다를 때, 입력부터 조회와 문서 출력까지 데이터가 바뀌는 지점을 추적합니다.
+## 01. About Me
 
-- **[법무관리 솔루션](career/legal-service.md)** 수임 사건의 비용이 화면과 출력물에서 다르게 표시돼 JavaScript 계산식, 출력용 SQL, ClipReport 함수를 대조하고 소수점 반올림 차이를 수정했습니다.
-- **[미디어 콘텐츠 플랫폼](career/media-platform.md)** 단편과 시리즈를 등록한 뒤 다시 조회해 관람 등급과 시청 등급의 저장·조회 오류를 수정하고, 콘텐츠 유형과 세부 유형의 코드 매핑을 바로잡았습니다.
+PHP 기반 온라인 설문조사 시스템 개발을 시작으로 Java와 Spring을 활용한 기업용 안전보건 관리 시스템, 법무관리 솔루션, 미디어 콘텐츠 플랫폼 등 다양한 도메인의 웹 서비스를 개발해 왔습니다.
 
-## 💼 프로젝트 경력
+신규 구축 프로젝트에서는 요구사항을 바탕으로 사용자 화면부터 서버 로직, 데이터베이스 연동까지 업무 기능 전반을 구현했습니다. 이후 법무관리 솔루션의 개발 및 운영을 담당하며 복잡한 업무 규칙과 기존 시스템의 구조를 분석하고, 법령 개정에 따른 기능 개선과 데이터 정합성 문제를 해결했습니다.
 
-### 미디어 콘텐츠 플랫폼
+최근에는 Spring Boot와 Vue.js 기반의 미디어 콘텐츠 플랫폼 고도화 프로젝트에 참여하여 회원 관리 기능 개발과 콘텐츠 등록·조회 오류 개선, 서비스 오픈 전 안정화 업무를 수행했습니다.
 
-| 참여 기간 | 프로젝트 | 주요 업무 | 주요 기술 |
-| --- | --- | --- | --- |
-| 2026.09 – 2026.12 | [미디어 콘텐츠 플랫폼](career/media-platform.md) | 서비스 계층에서 서로 다른 DB의 회원 정보와 승인 상태 통합, 콘텐츠 등록 오류 수정 | Java · Spring Boot · MyBatis · Vue 3 |
+다양한 개발 환경에서 기존 시스템의 구조와 업무 흐름을 파악하고 요구사항을 실제 기능으로 구현하는 역량을 키워왔습니다. 특히 서비스 전반의 처리 과정과 데이터 흐름을 분석하여 기존 기능을 개선하고 문제의 원인을 파악하는 데 강점이 있습니다.
 
-### 파루씨앤씨 · 2023.07 – 2025.12
+### 핵심 역량
 
-| 참여 기간 | 프로젝트 | 주요 업무 | 주요 기술 |
-| --- | --- | --- | --- |
-| 2024.04 – 2025.11 | [COLAW 법무관리 솔루션](career/legal-service.md) · 앤쌤 파견 | 사건 비용 계산식과 문서 출력 개선, 모바일 사건 검색 개발, 법령 개정 반영 및 운영 배포 | Java · Spring Boot · JavaScript · SQL Server · Oracle · ClipReport |
-| 2023.07 – 2024.03 | [기업용 안전보건 관리](career/safety.md) | 수기로 관리하던 안전 점검 업무를 ERP에 구현하고 담당자별 조회, 증빙 첨부 및 조치 이력 관리 기능 개발 | Java · Spring · JSP · jQuery · MySQL |
+- **Java 및 Spring 기반 백엔드 개발**  
+  기업용 업무 시스템 및 B2B 솔루션의 비즈니스 로직 구현, API 개발 및 유지보수
 
-**후속 업무 (2024.03 – 2024.04)**　안전보건 관리 기능을 사내 ERP에 적용했습니다.
+- **서비스 전반의 업무 로직 분석 및 개선**  
+  사용자 화면부터 서버, 데이터베이스까지 이어지는 처리 구조와 데이터 흐름을 파악하고 업무 요구사항에 맞춰 기존 기능과 비즈니스 로직 개선
 
-### 이전 프로젝트
+- **데이터베이스 활용 및 데이터 정합성 개선**  
+  SQL, MyBatis, 저장 프로시저를 활용한 데이터 처리와 업무 조건별 조회·저장 로직 개선
 
-| 참여 기간 | 프로젝트 | 주요 업무 | 주요 기술 |
-| --- | --- | --- | --- |
-| 2020.09 – 2022.11 | [온라인 설문 로직 개발](career/survey.md) | 응답별 문항 분기·조기 종료, 입력값 검증 및 결과 저장, 중복 참여 방지와 참여 인원 제한 | PHP · JavaScript · MySQL |
+- **레거시 시스템 분석 및 고도화**  
+  기존 시스템의 소스 코드와 업무 프로세스 분석, 신규 기능 개발 및 Spring Boot 전환 과정의 기능 개선
 
-## 🛠️ 기술 스택
+- **운영 장애 분석 및 해결**  
+  사용자 요청, 서버 로그, SQL 실행 결과를 기반으로 장애 원인을 분석하고 기능 오류 및 데이터 불일치 문제 해결
 
-| 분야 | 실무 사용 기술 |
-| --- | --- |
-| 백엔드 | Java · Spring Framework · Spring MVC · Spring Boot · PHP |
-| 데이터 접근 | MyBatis · SQL · 저장 프로시저 |
-| 데이터베이스 및 캐시 | PostgreSQL · MySQL · SQL Server · Oracle · Redis |
-| 프론트엔드 | JavaScript · JSP · jQuery · Vue 3 · AG Grid |
-| 문서 및 리포트 | ClipReport |
-| 빌드 및 배포 | Gradle · Jenkins · Argo CD |
-| 형상관리 및 협업 | Git · SVN · Jira · Confluence |
+- **서비스 운영 및 배포**  
+  Tomcat 기반 웹 애플리케이션 운영, Jenkins 및 Argo CD를 활용한 배포, 운영 서버 순차 재기동 및 배포 결과 검증
 
-## 🧩 개인 프로젝트
+- **업무 요구사항 분석 및 협업**  
+  고객 및 기획·법무·CS 등 유관 부서와의 소통을 통한 요구사항 분석 및 서비스 개선
 
-### [TravelMate · 여행 관리 서비스](projects/travelmate.md)
+## 02. Tech Stack
 
-2026.06 · Java · Spring Boot · JPA · H2 · React 18
+| 구분 | 기술 |
+|---|---|
+| Language | Java, PHP, JavaScript, SQL |
+| Backend | Spring Framework, Spring MVC, Spring Boot |
+| Frontend | Vue.js, JSP, JSTL, jQuery, HTML, CSS |
+| Database | Oracle, MySQL, SQL Server, PostgreSQL |
+| Data Access | MyBatis, Stored Procedure |
+| Server / WAS | Apache Tomcat |
+| Build | Gradle |
+| CI/CD | Jenkins, Argo CD |
+| Version Control | Git, SVN |
+| Development Tools | IntelliJ IDEA, Eclipse, STS, VS Code, DBeaver |
+| Reporting | ClipReport |
 
-여행별 일정·지출·문서를 관리하는 개인 학습용 프로젝트입니다. Antigravity로 애플리케이션 코드와 DB 설계 전체를 생성했으며, 서버에는 배포하지 않았습니다.
+## 03. Work Experience
 
-## 🎓 학력 및 자격
+| 참여 기간 | 프로젝트 | 주요 내용 |
+|---|---|---|
+| 2026.09 – 2026.12 | **[미디어 콘텐츠 플랫폼](career/media-platform.md)** | 미디어 콘텐츠 관리 플랫폼 고도화, 회원 관리 및 콘텐츠 입고 기능 개선, 서비스 오픈 전 안정화 |
+| 2024.04 – 2025.11 | **[COLAW 법무관리 솔루션](career/legal-service.md)** | 법무사·변호사 대상 B2B 솔루션 개발, 사건 관리 및 비용 계산 기능 개선, 레거시 시스템 고도화 및 운영 |
+| 2023.07 – 2024.03 | **[기업용 안전보건 관리 시스템](career/safety.md)** | ERP 기반 안전보건 관리 모듈 신규 구축, 안전점검 및 증빙 문서·조치 이력 관리 기능 개발 |
+| 2020.09 – 2022.11 | **[온라인 설문조사 시스템](career/survey.md)** | 고객사별 온라인 설문 개발, 응답 조건별 분기 처리 및 데이터 검증·참여 관리 기능 구현 |
 
-- **학력** 한국공학대학교(구 한국산업기술대학교) 컴퓨터공학 학사
-- **자격** SQL 개발자(SQLD) · 2024.04
+## 04. Personal Project
+
+### [TravelMate | 여행 관리 서비스](projects/travelmate.md)
+
+**2026.06 · Java, Spring Boot, JPA, H2, React**
+
+AI 개발 도구(Antigravity)를 활용해 여행 일정 및 경비 관리 서비스를 제작하며 Spring Boot와 JPA 기반의 애플리케이션 구조를 학습했습니다.
+
+## 05. Education
+
+| 졸업일 | 학교 | 전공 | 학위 |
+|---|---|---|---|
+| 2019.02 | 한국공학대학교(구 한국산업기술대학교) | 컴퓨터공학 | 학사 |
+
+## 06. Certificate
+
+| 취득일 | 자격증 | 발급기관 |
+|---|---|---|
+| 2024.04 | SQL 개발자(SQLD) | 한국데이터산업진흥원 |

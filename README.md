@@ -2,7 +2,7 @@
 
 ![Java](https://img.shields.io/badge/Java-243B53?style=flat-square) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-397A28?style=flat-square&logo=springboot&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-285F91?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-585C91?style=flat-square&logo=php&logoColor=white)
 
-PHP로 온라인 설문 시스템을 개발하며 웹 개발을 시작했습니다. 이후 Java와 Spring을 중심으로 안전보건 관리 시스템, 법무관리 솔루션, 미디어 콘텐츠 플랫폼을 개발하고 운영했습니다.
+PHP로 고객사별 온라인 설문 로직을 구현하며 웹 개발을 시작했습니다. 이후 Java와 Spring을 중심으로 안전보건 관리 시스템, 법무관리 솔루션, 미디어 콘텐츠 플랫폼을 개발하고 운영했습니다.
 
 화면에 표시된 값이 저장한 값과 다를 때, 입력부터 조회와 문서 출력까지 데이터가 바뀌는 지점을 추적합니다.
 
@@ -30,7 +30,7 @@ PHP로 온라인 설문 시스템을 개발하며 웹 개발을 시작했습니�
 
 | 참여 기간 | 프로젝트 | 주요 업무 | 주요 기술 |
 | --- | --- | --- | --- |
-| 2020.09 – 2022.11 | [온라인 설문·통계 플랫폼](career/survey.md) | 응답에 따른 문항 분기와 중복 응답 제한 구현, 응답 데이터 설계·검증 및 분석용 자료 추출 | PHP · JavaScript · MySQL |
+| 2020.09 – 2022.11 | [온라인 설문 로직 개발](career/survey.md) | 고객사가 제공한 설문지의 조건에 따라 다음 문항을 결정하는 분기 로직 구현 | PHP · JavaScript · MySQL |
 
 ## 🛠️ 기술 스택
 

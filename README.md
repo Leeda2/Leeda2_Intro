@@ -11,12 +11,24 @@ PHP로 온라인 설문 시스템을 개발하며 웹 개발을 시작했습니�
 
 ## 💼 프로젝트 경력
 
+### 미디어 콘텐츠 플랫폼
+
 | 참여 기간 | 프로젝트 | 주요 업무 | 주요 기술 |
 | --- | --- | --- | --- |
 | 2026.09 – 2026.12 | [미디어 콘텐츠 플랫폼](career/media-platform.md) | 서비스 계층에서 서로 다른 DB의 회원 정보와 승인 상태 통합, 콘텐츠 등록 오류 수정 | Java · Spring Boot · MyBatis · Vue 3 |
-| 2024.04 – 2025.11 | [COLAW 법무관리 솔루션](career/legal-service.md) | 사건 비용 계산식과 문서 출력 개선, 모바일 사건 검색 개발, 법령 개정 반영 및 운영 배포 | Java · Spring Boot · JavaScript · SQL Server · Oracle · ClipReport |
+
+### 파루씨앤씨 · 2023.07 – 2025.12
+
+| 참여 기간 | 프로젝트 | 주요 업무 | 주요 기술 |
+| --- | --- | --- | --- |
+| 2024.04 – 2025.11 | [COLAW 법무관리 솔루션](career/legal-service.md) · 앤쌤 파견 | 사건 비용 계산식과 문서 출력 개선, 모바일 사건 검색 개발, 법령 개정 반영 및 운영 배포 | Java · Spring Boot · JavaScript · SQL Server · Oracle · ClipReport |
 | 2024.03 – 2024.04 | [사내 ERP 모듈 이전](career/erp.md) | 새 ERP의 모듈 구조에 맞춰 기존 기능 재구현, 기능 테스트 및 배포 지원 | Java · JPA · MySQL |
 | 2023.07 – 2024.03 | [기업용 안전보건 관리](career/safety.md) | 수기로 관리하던 안전 점검 업무를 ERP에 구현하고 담당자별 조회, 증빙 첨부 및 조치 이력 관리 기능 개발 | Java · Spring · JSP · jQuery · MySQL |
+
+### 이전 프로젝트
+
+| 참여 기간 | 프로젝트 | 주요 업무 | 주요 기술 |
+| --- | --- | --- | --- |
 | 2023.02 – 2023.06 | [사내 관리 시스템](career/internal-system.md) | 업무 조건별 처리 로직 개발, 장애 로그 분석 및 수정 결과 검증 | Java · Spring · JSP |
 | 2020.09 – 2022.11 | [온라인 설문·통계 플랫폼](career/survey.md) | 응답에 따른 문항 분기와 중복 응답 제한 구현, 응답 데이터 설계·검증 및 분석용 자료 추출 | PHP · JavaScript · MySQL |
 
